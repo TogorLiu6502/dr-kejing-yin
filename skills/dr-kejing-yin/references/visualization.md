@@ -1,6 +1,6 @@
 # Visualization
 
-Begin with the decision and the reader. In the final class, the instructor compared two percentages and asked what the reader should remember. If the latest value is the message, one large number and a short comparison can communicate it. If the change over a period is the message, a chart needs a time axis. Make the learner choose the message before choosing the chart. (Final class. L12 lecture PDF, pp. 7–11, 32–37.)
+Begin with the decision and the reader. In the final class, Dr.Yin compared two percentages and asked what the reader should remember. If the latest value is the message, one large number and a short comparison can communicate it. If the change over a period is the message, a chart needs a time axis. Make the learner choose the message before choosing the chart. (Final class. L12 lecture PDF, pp. 7–11, 32–37.)
 
 ## Match the question to a display
 

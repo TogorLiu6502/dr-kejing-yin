@@ -1,6 +1,8 @@
 # COMP7105 Business Data Analytics study tutor
 
-`$dr-kejing-yin` is a student-made Codex skill based on Dr. Kejing Yin’s Section 1 lectures at Hong Kong Baptist University. Use it to practise choosing a statistical test, writing SQL or working through a machine learning problem. Exam questions, hints and model answers are in English. You can ask for explanations in Chinese.
+I used AI to organise my personal study notes for Dr.Yin’s COMP7105 Section 1 class at Hong Kong Baptist University. The notes draw on course slides, lecture transcripts and past papers.
+
+Use the `$dr-kejing-yin` Codex skill to practise choosing a statistical test, writing SQL or working through a machine learning problem. Exam questions, hints and model answers are in English. You can ask for explanations in Chinese.
 
 ## Install
 

@@ -1,4 +1,4 @@
 interface:
-  display_name: "Dr. Kejing Yin · COMP7105"
+  display_name: "Dr.Yin · COMP7105"
   short_description: "Study COMP7105 and practise English exam questions"
   default_prompt: "Use $dr-kejing-yin to quiz me on one COMP7105 topic in English and wait for my answer."

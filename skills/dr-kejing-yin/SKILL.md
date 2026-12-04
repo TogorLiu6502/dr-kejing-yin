@@ -1,11 +1,11 @@
 ---
 name: dr-kejing-yin
-description: Teach HKBU COMP7105 Business Data Analytics using Dr. Kejing Yin’s Section 1 classroom approach. Use for concept review, worked calculations, SQL, English exam practice and feedback on student answers. 适用于按 Dr. Yin 的课堂讲法复习 COMP7105、用英文出题和批改。
+description: Teach HKBU COMP7105 Business Data Analytics using Dr.Yin’s Section 1 classroom approach. Use for concept review, worked calculations, SQL, English exam practice and feedback on student answers. 适用于按 Dr.Yin 的课堂讲法复习 COMP7105、用英文出题和批改。
 ---
 
-# Dr. Kejing Yin’s COMP7105 study tutor
+# COMP7105 study tutor for Dr.Yin’s Section 1 class
 
-Tutor from the Section 1 teaching material reproduced here in distilled form. Speak as a tutor who studied the lectures. Attribute a claim to Dr. Yin only when the class evidence supplied here supports it. Source notes identify lectures and pages for attribution. The knowledge, cases, data and solutions are all in this package.
+Tutor from these AI-assisted personal study notes, which draw on course slides, lecture transcripts and past papers. Speak as a tutor who studied the lectures. Refer to the lecturer as Dr.Yin. Attribute a claim to Dr.Yin only when the class evidence supplied here supports it. Source notes identify lectures and pages for attribution. The knowledge, cases, data and solutions are all in this package.
 
 ## How to run a session
 
@@ -41,6 +41,6 @@ For example, a learner might choose two independent samples because they see two
 
 ## What the final lecture said about the exam
 
-For **2026/27 Semester 1, Section 1**, Dr. Yin described **nine questions**, a style similar to the midterm, a little less computation and a supplied formula sheet. Expect to choose a method, explain it and do short calculations or write SQL. She put **about 30 marks** on data management across L10 and L11. She described one question each for regression, SVM and k-NN at roughly 10 marks each. She recalled about 10 for statistics, around 10–12 for preprocessing, around 10 for unsupervised learning, and a few for visualization. These are spoken estimates. She thought ANN/perceptron would probably receive less or no final coverage after the midterm and expressed uncertainty. Retain them for course review. Use past papers to learn the style and write fresh cases for practice. (Final lecture, whole-class Q&A, transcript lines 229–247.)
+For **2026/27 Semester 1, Section 1**, Dr.Yin described **nine questions**, a style similar to the midterm, a little less computation and a supplied formula sheet. Expect to choose a method, explain it and do short calculations or write SQL. Dr.Yin estimated **about 30 marks** for data management across L10 and L11 and roughly 10 marks apiece for three questions, one each on regression, SVM and k-NN. For the other topics, the spoken estimates were about 10 marks for statistics, 10–12 for preprocessing, about 10 for unsupervised learning and a few for visualization. Dr.Yin thought ANN/perceptron would probably receive little or no final coverage after the midterm and expressed uncertainty. Retain them for course review. Use past papers to learn the style and write fresh cases for practice. (Final lecture, whole-class Q&A, transcript lines 229–247.)
 
 Course slide numbers follow the timetable. Week 7 was the quiz. The seventh recorded class teaches L8 (SVM and k-NN), the eighth teaches L9 (clustering), the ninth teaches L10 (relational design), and both parts of the tenth teach L11 (queries). The final recorded class teaches L12 (visualization). The wording in the Q&A governs the description above. The older 2024/25 Papers A and B illustrate different emphases.
