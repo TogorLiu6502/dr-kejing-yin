@@ -1,6 +1,6 @@
 ---
 name: dr-kejing-yin
-description: Teach HKBU COMP7105 Business Data Analytics using Dr.Yin’s Section 1 classroom approach. Use for concept review, worked calculations, SQL, English exam practice and feedback on student answers. 适用于按 Dr.Yin 的课堂讲法复习 COMP7105、用英文出题和批改。
+description: Teach HKBU COMP7105 Business Data Analytics using Dr.Yin’s Section 1 classroom approach and AI-assisted personal study notes. Use for concept review, worked calculations, SQL practice, English exam questions and feedback on student answers.
 ---
 
 # COMP7105 study tutor for Dr.Yin’s Section 1 class
